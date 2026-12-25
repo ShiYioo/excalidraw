@@ -1,0 +1,47 @@
+{
+  "name": "excalidraw",
+  "displayName": {
+    "en": "Excalidraw Whiteboard",
+    "zh-CN": "Excalidraw 白板"
+  },
+  "version": "0.1.0",
+  "description": {
+    "en": "Interactive game-design whiteboard (.excalidraw) with AI co-editing, live selection sync, auto-layout, and offline SVG export",
+    "zh-CN": "支持 AI 协同编辑、选区实时同步、自动排版与离线 SVG 导出的互动游戏设计白板（.excalidraw）"
+  },
+  "about": {
+    "en": "Adds a full offline Excalidraw-compatible whiteboard panel to your OhMyGame project for sketching game loops, level layouts, UI wireframes, and state machines. Elements selected on the canvas sync live to your coding agent via panel state, and one click attaches the exact selection or a PNG snapshot to chat. Coding agents can create boards from presets, inspect diagram structure, edit or replace selected regions, auto-layout nodes, and export clean standalone SVGs.",
+    "zh-CN": "为 OhMyGame 项目提供完全离线的 Excalidraw 兼容设计白板，可用于绘制核心玩法循环、关卡草图、UI 线框图与状态机。画布选区会通过面板状态实时同步给编程智能体，一键即可将选中元素或 PNG 截图发送到聊天框；智能体也能从模板新建白板、读取图表结构、精准增改元素、自动排版并导出独立 SVG。"
+  },
+  "homepage": "https://github.com/ShiYioo/excalidraw",
+  "icon": "assets/icon.svg",
+  "categories": ["design", "workflow"],
+  "entries": "./entries.mjs",
+  "pages": [
+    {
+      "id": "board",
+      "place": "project",
+      "area": "center",
+      "file": "ui/board.html",
+      "title": {
+        "en": "Whiteboard",
+        "zh-CN": "白板"
+      }
+    }
+  ],
+  "skills": "skills",
+  "try": [
+    {
+      "en": "Create a game-loop whiteboard at design/core-loop.excalidraw and export it to SVG.",
+      "zh-CN": "在 design/core-loop.excalidraw 创建一个核心循环白板并导出为 SVG。"
+    },
+    {
+      "en": "Inspect the elements I selected on the whiteboard and expand them into a detailed combat state machine.",
+      "zh-CN": "查看我在白板上选中的元素，并将它扩展为完整的战斗状态机流程图。"
+    },
+    {
+      "en": "Auto-layout design/level-layout.excalidraw cleanly and add a boss arena room connected from the hub.",
+      "zh-CN": "自动整理 design/level-layout.excalidraw 的布局，并从枢纽区域连出一个新的 Boss 竞技场房间。"
+    }
+  ]
+}
